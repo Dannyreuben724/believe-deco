@@ -1,0 +1,16 @@
+{
+  "name": "BELIEVE DECO",
+  "short_name": "BELIEVE DECO",
+  "description": "Furniture and Interior Decoration",
+  "start_url": "../index.html",
+  "display": "standalone",
+  "background_color": "#f8f5ef",
+  "theme_color": "#a47c42",
+  "icons": [
+    {
+      "src": "../icons/believe-deco-app-icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
